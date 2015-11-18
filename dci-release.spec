@@ -22,12 +22,12 @@ install -d %{buildroot}/%{_sysconfdir}/yum.repos.d
 cat > %{buildroot}/%{_sysconfdir}/yum.repos.d/dci.repo <<EOF
 [dci]
 name=Distributed CI - Fedora \$releasever
-baseurl=http://46.231.133.31/repos/current/fedora/\$releasever/\$basearch/
+baseurl=http://dci.enovance.com/repos/current/fedora/\$releasever/\$basearch/
 gpgcheck=0
 
 [dci-devel]
 name=Distributed CI - Development Version - Fedora \$releasever
-baseurl=http://46.231.133.31/repos/development/fedora/\$releasever/\$basearch/
+baseurl=http://dci.enovance.com/repos/development/fedora/\$releasever/\$basearch/
 gpgcheck=0
 EOF
 %endif
@@ -36,12 +36,12 @@ EOF
 cat > %{buildroot}/%{_sysconfdir}/yum.repos.d/dci.repo <<EOF
 [dci]
 name=Distributed CI - CentOS \$releasever
-baseurl=http://46.231.133.31/repos/current/el/\$releasever/\$basearch/
+baseurl=http://dci.enovance.com/repos/current/el/\$releasever/\$basearch/
 gpgcheck=0
 
 [dci-devel]
 name=Distributed CI - Development Version - CentOS \$releasever
-baseurl=http://46.231.133.31/repos/development/el/\$releasever/\$basearch/
+baseurl=http://dci.enovance.com/repos/development/el/\$releasever/\$basearch/
 gpgcheck=0
 EOF
 %endif
