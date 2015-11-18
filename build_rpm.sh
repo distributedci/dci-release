@@ -10,7 +10,6 @@ rpmbuild -bs ${HOME}/rpmbuild/SPECS/${PROJ_NAME}.spec
 
 # Build the RPMs in a clean chroot environment with mock to detect missing
 # BuildRequires lines.
-#
 for arch in fedora-22-x86_64 fedora-23-x86_64 epel-7-x86_64; do
 
     if [[ "$arch" == "fedora-23-x86_64" ]]; then
