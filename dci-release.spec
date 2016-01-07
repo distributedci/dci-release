@@ -25,6 +25,11 @@ name=Distributed CI - Fedora \$releasever
 baseurl=http://dci.enovance.com/repos/current/fedora/\$releasever/\$basearch/
 gpgcheck=0
 
+[dci-extras]
+name=Distributed CI - No upstream package - Fedora \$releasever
+baseurl=http://dci.enovance.com/repos/extras/fedora/\$releasever/\$basearch/
+gpgcheck=0
+
 [dci-devel]
 name=Distributed CI - Development Version - Fedora \$releasever
 baseurl=http://dci.enovance.com/repos/development/fedora/\$releasever/\$basearch/
@@ -37,6 +42,11 @@ cat > %{buildroot}/%{_sysconfdir}/yum.repos.d/dci.repo <<EOF
 [dci]
 name=Distributed CI - CentOS \$releasever
 baseurl=http://dci.enovance.com/repos/current/el/\$releasever/\$basearch/
+gpgcheck=0
+
+[dci-extras]
+name=Distributed CI - No upstream package - CentOS \$releasever
+baseurl=http://dci.enovance.com/repos/extras/el/\$releasever/\$basearch/
 gpgcheck=0
 
 [dci-devel]
