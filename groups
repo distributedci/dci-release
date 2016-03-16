@@ -1,5 +1,5 @@
-# UUID          Group Name
-9562193e1f1647ee1c2004b4fb7996e84ae7e717 	Non-Interactive Users
-eaf8d3373d170375a033f603af54ac6ea8c416d0       	dci-release-core
-ec5da596612e4ad203c7bcac060d7ff8cb34b3d1        	dci-release-ptl
-global:Registered-Users		Registered Users
+# UUID                                  	Group Name
+#
+eaf8d3373d170375a033f603af54ac6ea8c416d0	dci-release-core
+ec5da596612e4ad203c7bcac060d7ff8cb34b3d1	dci-release-ptl
+global:Registered-Users                 	Registered Users
