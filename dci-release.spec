@@ -22,21 +22,21 @@ install -d %{buildroot}/%{_sysconfdir}/yum.repos.d
 cat > %{buildroot}/%{_sysconfdir}/yum.repos.d/dci.repo <<EOF
 [dci]
 name=Distributed CI - Fedora \$releasever
-baseurl=http://dci.enovance.com/repos/current/fedora/\$releasever/\$basearch/
+baseurl=http://packages.distributed-ci.io/repos/current/fedora/\$releasever/\$basearch/
 gpgcheck=1
-gpgkey=http://dci.enovance.com/RPM-GPG-KEY-distributedci
+gpgkey=http://packages.distributed-ci.io/RPM-GPG-KEY-distributedci
 
 [dci-extras]
 name=Distributed CI - No upstream package - Fedora \$releasever
-baseurl=http://dci.enovance.com/repos/extras/fedora/\$releasever/\$basearch/
+baseurl=http://packages.distributed-ci.io/repos/extras/fedora/\$releasever/\$basearch/
 gpgcheck=1
-gpgkey=http://dci.enovance.com/RPM-GPG-KEY-distributedci
+gpgkey=http://packages.distributed-ci.io/RPM-GPG-KEY-distributedci
 
 [dci-devel]
 name=Distributed CI - Development Version - Fedora \$releasever
-baseurl=http://dci.enovance.com/repos/development/fedora/\$releasever/\$basearch/
+baseurl=http://packages.distributed-ci.io/repos/development/fedora/\$releasever/\$basearch/
 gpgcheck=1
-gpgkey=http://dci.enovance.com/RPM-GPG-KEY-distributedci
+gpgkey=http://packages.distributed-ci.io/RPM-GPG-KEY-distributedci
 EOF
 %endif
 
@@ -44,21 +44,21 @@ EOF
 cat > %{buildroot}/%{_sysconfdir}/yum.repos.d/dci.repo <<EOF
 [dci]
 name=Distributed CI - CentOS \$releasever
-baseurl=http://dci.enovance.com/repos/current/el/\$releasever/\$basearch/
+baseurl=http://packages.distributed-ci.io/repos/current/el/\$releasever/\$basearch/
 gpgcheck=1
-gpgkey=http://dci.enovance.com/RPM-GPG-KEY-distributedci
+gpgkey=http://packages.distributed-ci.io/RPM-GPG-KEY-distributedci
 
 [dci-extras]
 name=Distributed CI - No upstream package - CentOS \$releasever
-baseurl=http://dci.enovance.com/repos/extras/el/\$releasever/\$basearch/
+baseurl=http://packages.distributed-ci.io/repos/extras/el/\$releasever/\$basearch/
 gpgcheck=1
-gpgkey=http://dci.enovance.com/RPM-GPG-KEY-distributedci
+gpgkey=http://packages.distributed-ci.io/RPM-GPG-KEY-distributedci
 
 [dci-devel]
 name=Distributed CI - Development Version - CentOS \$releasever
-baseurl=http://dci.enovance.com/repos/development/el/\$releasever/\$basearch/
+baseurl=http://packages.distributed-ci.io/repos/development/el/\$releasever/\$basearch/
 gpgcheck=1
-gpgkey=http://dci.enovance.com/RPM-GPG-KEY-distributedci
+gpgkey=http://packages.distributed-ci.io/RPM-GPG-KEY-distributedci
 EOF
 %endif
 
@@ -67,5 +67,7 @@ EOF
 %{_sysconfdir}/yum.repos.d/dci.repo
 
 %changelog
+* Thu Jun 09 2016 Yanis Guenane <yguenane@redhat.com> 0.1-2
+- Use the new domain name packages.distributed-ci.io
 * Fri Nov 13 2015 Yanis Guenane <yguenane@redhat.com> 0.1-1
 - Initial commit
