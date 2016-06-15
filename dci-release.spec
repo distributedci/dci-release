@@ -29,7 +29,7 @@ gpgkey=http://packages.distributed-ci.io/RPM-GPG-KEY-distributedci
 [dci-extras]
 name=Distributed CI - No upstream package - Fedora \$releasever
 baseurl=http://packages.distributed-ci.io/repos/extras/fedora/\$releasever/\$basearch/
-gpgcheck=1
+gpgcheck=0
 gpgkey=http://packages.distributed-ci.io/RPM-GPG-KEY-distributedci
 
 [dci-devel]
@@ -51,7 +51,7 @@ gpgkey=http://packages.distributed-ci.io/RPM-GPG-KEY-distributedci
 [dci-extras]
 name=Distributed CI - No upstream package - CentOS \$releasever
 baseurl=http://packages.distributed-ci.io/repos/extras/el/\$releasever/\$basearch/
-gpgcheck=1
+gpgcheck=0
 gpgkey=http://packages.distributed-ci.io/RPM-GPG-KEY-distributedci
 
 [dci-devel]
