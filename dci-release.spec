@@ -68,7 +68,7 @@ EOF
 
 %changelog
 * Thu Jul 27 2017 Dimitri Savineau <dsavinea@redhat.com> 0.1-4
-- Rebuilt for Fedora 26
+- Rebuilt for Fedora 26 DO NOT MERGE
 * Mon Jul 25 2016 Yanis Guenane <yguenane@redhat.com> 0.1-3
 - Use https to get the packages
 * Thu Jun 09 2016 Yanis Guenane <yguenane@redhat.com> 0.1-2
