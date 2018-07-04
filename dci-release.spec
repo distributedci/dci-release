@@ -1,6 +1,6 @@
 Name:           dci-release
 Version:        0.1
-Release:        5%{?dist}
+Release:        6%{?dist}
 
 Summary:        Distributed CI repository configuration
 License:        ASL2.0
@@ -31,12 +31,6 @@ baseurl=https://packages.distributed-ci.io/repos/extras/el/\$releasever/\$basear
 gpgcheck=0
 gpgkey=https://packages.distributed-ci.io/RPM-GPG-KEY-distributedci
 priority=1
-
-[dci-devel]
-name=Distributed CI - Development Version - CentOS \$releasever
-baseurl=https://packages.distributed-ci.io/repos/development/el/\$releasever/\$basearch/
-gpgcheck=1
-gpgkey=https://packages.distributed-ci.io/RPM-GPG-KEY-distributedci
 EOF
 
 %files
@@ -44,6 +38,8 @@ EOF
 %{_sysconfdir}/yum.repos.d/dci.repo
 
 %changelog
+* Wed Jul 04 2018 Yanis Guenane <yguenane@redhat.com> 0.1-6
+- Remove development repo
 * Wed Jul 04 2018 Yanis Guenane <yguenane@redhat.com> 0.1-5
 - Remove Fedora support
 * Thu Jul 27 2017 Dimitri Savineau <dsavinea@redhat.com> 0.1-4
