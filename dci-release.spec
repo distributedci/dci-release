@@ -30,6 +30,7 @@ name=Distributed CI - No upstream package - CentOS \$releasever
 baseurl=https://packages.distributed-ci.io/repos/extras/el/\$releasever/\$basearch/
 gpgcheck=0
 gpgkey=https://packages.distributed-ci.io/RPM-GPG-KEY-distributedci
+priority=1
 
 [dci-devel]
 name=Distributed CI - Development Version - CentOS \$releasever
