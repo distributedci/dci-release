@@ -1,0 +1,9 @@
+Code-Review+2: Gonéri Le Bouder <goneri@lebouder.net>
+Code-Review+2: Dimitri Savineau <dsavinea@redhat.com>
+Workflow+1: Yanis Guenane <yguenane@gmail.com>
+Verified+2: Zuul CI <zuul@softwarefactory-project.io>
+Submitted-by: Zuul CI <zuul@softwarefactory-project.io>
+Submitted-at: Tue, 24 Jul 2018 07:18:58 +0000
+Reviewed-on: https://softwarefactory-project.io/r/12877
+Project: dci-release
+Branch: refs/heads/master
