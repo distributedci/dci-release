@@ -24,13 +24,6 @@ name=Distributed CI - CentOS \$releasever
 baseurl=https://packages.distributed-ci.io/repos/current/el/\$releasever/\$basearch/
 gpgcheck=1
 gpgkey=https://packages.distributed-ci.io/RPM-GPG-KEY-distributedci
-
-[dci-extras]
-name=Distributed CI - No upstream package - CentOS \$releasever
-baseurl=https://packages.distributed-ci.io/repos/extras/el/\$releasever/\$basearch/
-gpgcheck=0
-gpgkey=https://packages.distributed-ci.io/RPM-GPG-KEY-distributedci
-priority=1
 EOF
 
 %files
