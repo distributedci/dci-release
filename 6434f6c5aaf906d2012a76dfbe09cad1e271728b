@@ -1,0 +1,8 @@
+Code-Review+2: Dimitri Savineau <dsavinea@redhat.com>
+Workflow+1: Yanis Guenane <yguenane@gmail.com>
+Verified+2: Zuul CI <zuul@softwarefactory-project.io>
+Submitted-by: Zuul CI <zuul@softwarefactory-project.io>
+Submitted-at: Thu, 23 Aug 2018 13:46:46 +0000
+Reviewed-on: https://softwarefactory-project.io/r/13427
+Project: dci-release
+Branch: refs/heads/master
