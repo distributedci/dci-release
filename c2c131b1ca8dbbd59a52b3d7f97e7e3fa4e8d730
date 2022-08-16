@@ -1,0 +1,8 @@
+Code-Review+2: Bill Peck <bill@pecknet.com>
+Workflow+1: Bill Peck <bill@pecknet.com>
+Verified+2: Zuul CI <zuul@softwarefactory-project.io>
+Submitted-by: Zuul CI <zuul@softwarefactory-project.io>
+Submitted-at: Tue, 16 Aug 2022 20:47:45 +0000
+Reviewed-on: https://softwarefactory-project.io/r/c/dci-release/+/25824
+Project: dci-release
+Branch: refs/heads/master
