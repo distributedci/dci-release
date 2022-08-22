@@ -1,6 +1,6 @@
 Name:           dci-release
 Version:        0.1
-Release:        8%{?dist}
+Release:        9%{?dist}
 
 Summary:        Distributed CI repository configuration
 License:        ASL2.0
@@ -31,7 +31,7 @@ EOF
 %{_sysconfdir}/yum.repos.d/dci.repo
 
 %changelog
-* Tue Aug 16 2022 Bill Peck <bpeck@redhat.com> 0.1-7
+* Tue Aug 16 2022 Bill Peck <bpeck@redhat.com> 0.1-9
 - Rebuild for EL9
 * Tue Oct 06 2020 Haïkel Guémar <hguemar@fedoraproject.org> - 0.1-7
 - Rebuild for EL8
