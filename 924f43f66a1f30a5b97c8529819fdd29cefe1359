@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d1d2ad0e_0ac670e5",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 606
+      },
+      "writtenOn": "2022-08-22T17:57:08Z",
+      "side": 1,
+      "message": "Now that dci-config task is fixed we should see this deploy to packages.distributed-ci.io top level dir",
+      "revId": "924f43f66a1f30a5b97c8529819fdd29cefe1359",
+      "serverId": "6c1dc8ef-8b94-40e4-bd83-c2359d45ecc0"
+    }
+  ]
+}
