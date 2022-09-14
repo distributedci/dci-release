@@ -1,6 +1,6 @@
 Name:           dci-release
-Version:        0.1
-Release:        9%{?dist}
+Version:        0.2
+Release:        1%{?dist}
 
 Summary:        Distributed CI repository configuration
 License:        ASL2.0
@@ -24,6 +24,12 @@ name=Distributed CI - CentOS \$releasever
 baseurl=https://packages.distributed-ci.io/repos/current/el/\$releasever/\$basearch/
 gpgcheck=1
 gpgkey=https://packages.distributed-ci.io/RPM-GPG-KEY-distributedci
+
+[dci-extras]
+name=Distributed CI - CentOS Extras \$releasever
+baseurl=https://packages.distributed-ci.io/repos/extras/el/\$releasever/\$basearch/
+gpgcheck=1
+gpgkey=https://packages.distributed-ci.io/RPM-GPG-KEY-distributedci
 EOF
 
 %files
@@ -31,6 +37,8 @@ EOF
 %{_sysconfdir}/yum.repos.d/dci.repo
 
 %changelog
+* Wed Sep 14 2022 Bill Peck <bpeck@redhat.com> 0.2-1
+- Add extras repo
 * Tue Aug 16 2022 Bill Peck <bpeck@redhat.com> 0.1-9
 - Rebuild for EL9
 * Tue Oct 06 2020 Haïkel Guémar <hguemar@fedoraproject.org> - 0.1-7
