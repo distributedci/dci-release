@@ -16,6 +16,23 @@
       "message": "Blocking while fixing the package signing job",
       "revId": "fbc8896c0f6aba0a71e8de80864683ccead8baed",
       "serverId": "6c1dc8ef-8b94-40e4-bd83-c2359d45ecc0"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "13ceb505_4822c4fe",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 166
+      },
+      "writtenOn": "2022-11-24T22:21:21Z",
+      "side": 1,
+      "message": "Good for me",
+      "revId": "fbc8896c0f6aba0a71e8de80864683ccead8baed",
+      "serverId": "6c1dc8ef-8b94-40e4-bd83-c2359d45ecc0"
     }
   ]
 }
