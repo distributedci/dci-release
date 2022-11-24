@@ -1,6 +1,12 @@
+%if 0${?rhel} && 0%{?rhel} < 9
+%global dci_gpgkey RPM-GPG-KEY-distributedci
+%else
+%global dci_gpgkey RPM-GPG-KEY-distributedci-el%{?rhel}
+%endif
+
 Name:           dci-release
 Version:        0.1
-Release:        9%{?dist}
+Release:        10%{?dist}
 
 Summary:        Distributed CI repository configuration
 License:        ASL2.0
@@ -23,7 +29,7 @@ cat > %{buildroot}/%{_sysconfdir}/yum.repos.d/dci.repo <<EOF
 name=Distributed CI - CentOS \$releasever
 baseurl=https://packages.distributed-ci.io/repos/current/el/\$releasever/\$basearch/
 gpgcheck=1
-gpgkey=https://packages.distributed-ci.io/RPM-GPG-KEY-distributedci
+gpgkey=https://packages.distributed-ci.io/%{dci_gpgkey}
 EOF
 
 %files
@@ -31,6 +37,8 @@ EOF
 %{_sysconfdir}/yum.repos.d/dci.repo
 
 %changelog
+* Thu Nov 24 2022 François Charlier <fcharlie@redhat.com> 0.1-10
+- Use different gpgkey for EL9 and others
 * Tue Aug 16 2022 Bill Peck <bpeck@redhat.com> 0.1-9
 - Rebuild for EL9
 * Tue Oct 06 2020 Haïkel Guémar <hguemar@fedoraproject.org> - 0.1-7
