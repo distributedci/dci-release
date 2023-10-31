@@ -5,8 +5,8 @@
 %endif
 
 Name:           dci-release
-Version:        0.2.0
-Release:        1%{?dist}
+Version:        0.2.1
+Release:        1.VERS%{?dist}
 
 Summary:        Distributed CI repository configuration
 License:        ASL2.0
@@ -16,6 +16,15 @@ BuildArch:      noarch
 
 %description
 This package contains the Distributed CI repository configuration file
+
+%pre
+mv /var/lib/rpm/.rpm.lock /tmp
+%if 0%{?rhel} == 9
+rpm -e gpg-pubkey-9250d061-637f88be || true
+%else
+rpm -e gpg-pubkey-071b927d-56b88d95 || true
+%endif
+mv /tmp/.rpm.lock /var/lib/rpm
 
 %prep
 
@@ -29,7 +38,7 @@ cat > %{buildroot}/%{_sysconfdir}/yum.repos.d/dci.repo <<EOF
 name=Distributed CI - CentOS \$releasever
 baseurl=https://packages.distributed-ci.io/repos/current/el/\$releasever/\$basearch/
 gpgcheck=1
-gpgkey=https://packages.distributed-ci.io/%{dci_gpgkey} https://packages.distributed-ci.io/RPM-GPG-KEY-DCI-2024
+gpgkey=https://packages.distributed-ci.io/RPM-GPG-KEY-DCI-2024
 EOF
 
 %files
@@ -37,6 +46,8 @@ EOF
 %{_sysconfdir}/yum.repos.d/dci.repo
 
 %changelog
+* Tue Oct 31 2023 Guillaume Vincent <gvincent@redhat.com> - 0.2.1-1
+- Remove the old GPG KEY
 * Fri Oct 20 2023 Guillaume Vincent <gvincent@redhat.com> - 0.2.0-1
 - Add the new GPG KEY
 * Thu Nov 24 2022 François Charlier <fcharlie@redhat.com> 0.1-10
